@@ -1,0 +1,2 @@
+# ExamPDFSummrizeSkill
+一个skill用于总结你的开卷考试课件pdf，省去麻烦
